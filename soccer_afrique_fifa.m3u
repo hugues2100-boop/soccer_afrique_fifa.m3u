@@ -1,0 +1,21 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id=“fifa_plus” tvg-name=“FIFA+ (portail officiel)”
+group-title=“Football,Afrique”,FIFA+ - portail live
+https://www.plus.fifa.com/en/
+
+#EXTINF:-1 tvg-id=“fifa_plus_youtube” tvg-name=“FIFA+ - Chaîne YouTube
+(streams & lives)” group-title=“Football,Afrique”,FIFA+ YouTube
+(streams) https://www.youtube.com/@fifaplus/streams
+
+#EXTINF:-1 tvg-id=“caf_tv” tvg-name=“CAF TV - Chaîne YouTube officielle”
+group-title=“Football,Afrique”,CAF TV (YouTube)
+https://www.youtube.com/channel/UCr5K057x3mHroPHsNk9OiwA
+
+#EXTINF:-1 tvg-id=“iptv_org_sports” tvg-name=“iptv-org — catégorie
+Sports (streams publics légaux)” group-title=“Football,Sports”,iptv-org
+Sports https://iptv-org.github.io/iptv/categories/sports.m3u
+
+#EXTINF:-1 tvg-id=“fifa_live_schedule” tvg-name=“FIFA+ Live Schedule
+(calendrier & liens officiels)” group-title=“Football,Afrique”,FIFA+
+Live Schedule https://www.plus.fifa.com/en/live-schedule/competitions
